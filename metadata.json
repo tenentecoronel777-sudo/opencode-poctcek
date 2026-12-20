@@ -1,0 +1,6 @@
+{
+  "name": "opencode-poctek",
+  "description": "Assistente pessoal e motor de codigo local no celular com chat de IA, terminal, automacoes, memoria, skills do GitHub, notas e arquivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
